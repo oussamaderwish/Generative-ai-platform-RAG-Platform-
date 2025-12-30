@@ -1,0 +1,6 @@
+question,reponse
+"Quelle est la politique de télétravail?","La politique permet jusqu'à 3 jours de télétravail par semaine avec horaires flexibles entre 7h et 20h."
+"À quelle heure sont les sauvegardes?","Les sauvegardes de la base de données sont effectuées quotidiennement à 2h00."
+"Combien de jours de congés payés?","Il y a 25 jours de congés payés par an plus 10 jours de RTT."
+"Quels sont les avantages sociaux?","Les avantages incluent tickets restaurant à 10€ par jour, mutuelle 100% prise en charge et 50% de remboursement des transports."
+"Comment fonctionne l'authentification API?","L'API nécessite une authentification pour l'endpoint GET /api/users qui retourne la liste des utilisateurs."
